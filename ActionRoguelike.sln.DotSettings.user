@@ -1,0 +1,3 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:Boolean x:Key="/Default/UnloadedProject/UnloadedProjects/=105ec072_002Dec0f_002D35d9_002D9e44_002D7d3f2df3d0f6_0023UE5/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/UnloadedProject/UnloadedProjects/=45ca07cc_002D6ca6_002D30ce_002Dbe5f_002D94c9f9f5912e_0023ActionRoguelike/@EntryIndexedValue">True</s:Boolean></wpf:ResourceDictionary>
